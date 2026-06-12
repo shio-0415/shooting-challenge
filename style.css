@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+}
+
+#field {
+  display: block;
+  margin: 0 auto;
+}
